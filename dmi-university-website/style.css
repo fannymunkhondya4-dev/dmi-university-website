@@ -1,0 +1,78 @@
+/*general page styling*/
+body{
+    font-family: Arial;
+    margin:0;
+    background-color: #f4f6f8;
+}
+/*Header styling*/
+ header{
+    background-color: #003366;
+    color:white;
+    padding: 20px;
+    text-align: center;
+}
+
+/*Navigation*/
+nav a{
+    color: white;
+    text-decoration: none;
+    margin:0 10px;
+    font-weight: bold;
+}
+nav a: hover{
+    text-decoration: underline;
+}
+/*Page sections*/
+section{
+    padding: 20px;
+    margin: 20px;
+    background-color: white;
+    border-radius: 5px;
+}
+/*Section headings*/
+h2{
+    color:#003366;
+}
+.container{
+    display:flex;
+    gap:20px;
+    margin:20px;
+}
+.content{
+    flex:3;
+    background-color: white;
+    padding: 20px;
+    border-radius: 5px;
+} 
+.sidebar{
+    flex:1;
+    background-color: #e9eef3;
+    padding: 20px;
+    border-radius: 5px;
+}
+.sidebar 3{
+    color: #003366;
+}
+
+form input, form textarea{
+width:100%;
+padding:8px;
+margin-top: 5px;
+}
+form button{
+    background-color: #003366;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor:pointer;
+}
+form button hover{
+    background-color: #0055aa;
+}
+footer{
+   background-color: #003366;
+   color: white;
+   text-align: center;
+   padding: 15px;
+   margin-top: 20px; 
+}
